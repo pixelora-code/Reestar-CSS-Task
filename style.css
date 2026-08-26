@@ -1,0 +1,58 @@
+body{
+    
+  font-family: "Prociono", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.container-one{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.container-two{
+    text-align: center;
+    margin-top: 10px;
+    
+}
+.container-two__imag{
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+}
+.container-two__food1,.container-two__food2,.container-two__food3,.container-two__food4{
+    display: inline-block;
+    border: solid black 2px;
+}
+.container-two__button{
+    background-color: black;
+    color:white;
+    padding:10px;
+}
+.container-two p{
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.container-three{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: 10px auto;
+    height: 200px;
+    margin-top: 10px;
+}
+.container-three h1{
+    padding-top: 10px;
+}
+.container-three__form{
+    text-align: center;
+}
+.container-three__form table{
+    margin: auto;
+}
+.container-four{
+    width: 500px;
+    background-color: yellow;
+    text-align: center;
+    margin-top: 10px;
+}
